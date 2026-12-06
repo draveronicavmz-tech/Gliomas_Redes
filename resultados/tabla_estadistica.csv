@@ -1,0 +1,4 @@
+metrica,n_controles,n_gliomas,mediana_controles,mediana_gliomas,diferencia_medianas,U,p,p_holm
+Eficiencia global,11,10,0.3137,0.2823,0.0314,82.0,0.062031,0.124062
+Clustering medio,11,10,0.4361,0.3661,0.07,81.0,0.072549,0.124062
+Fuerza media,11,10,9.1488,7.8036,1.3452,86.0,0.031734,0.095202

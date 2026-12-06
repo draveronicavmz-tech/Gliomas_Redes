@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+ds001226/
+*.nii
+*.nii.gz
+*.mat
